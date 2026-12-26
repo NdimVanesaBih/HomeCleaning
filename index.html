@@ -9,21 +9,21 @@
 
 <body>
   <section class="grid md:grid-cols-2 items-center bg-green-50 gap-3">
-    <div class="relative w-full md:h-140 h-96 sm:order-2 bg-[url('/background.png')] bg-cover">
+    <div class="relative w-full md:h-140 h-120 sm:order-2 bg-[url('/background.png')] bg-cover absolute">
       <img src="./public/image 1.png" alt=""
-        class="absolute top-20 md:left-65 items-end md:w-100 md:h-120 w-60 h-72 left-40">
+        class="absolute md:top-20 top-90 md:left-65 items-end md:w-100 md:h-120 w-60 h-72 left-40">
     </div>
 
-    <div class="mx-5">
+    <div class="mx-5 relative md:mb-0 z-50 bottom-120 md:bottom-0">
       
-      <header class=" flex items-center justify-between">
+      <header class=" flex items-center justify-between bg-green-100 p-4 rounded-3xl md:rounded-none md:bg-green-50 fixed">
         <img src="./public/logo.png" alt="" class="w-15 md:w-30 md:h-18 w-30 me-auto shrink-0 ">
-        <ul id="off-screen" class="md:flex md:gap-8 items-center hidden absolute mt-70 md:mt-0 left-52 righ-52 text-3xl md:text-xl md:ml-20 bg-white/20">
-          <li><a href="#section">Home</a></li>
-          <li class="mt-4 md:mt-0"><a href="">About</a></li>
-          <li class="mt-4 md:mt-0"><a href="">Services</a></li>
-          <li class="mt-4 md:mt-0"><a href="">Contact</a></li>
-        </ul>
+          <ul id="off-screen" class="md:flex md:gap-8 items-center hidden absolute mt-70 md:mt-0 md:left-52 text-3xl md:text-xl md:ml-20 md:bg-hidden bg-black/3 w-95 md:w-0 text-center">
+            <li><a href="#section">Home</a></li>
+            <li class="mt-4 md:mt-0"><a href="">About</a></li>
+            <li class="mt-4 md:mt-0"><a href="">Services</a></li>
+            <li class="mt-4 md:mt-0"><a href="">Contact</a></li>
+          </ul>
         <div>
           <img src="./public/Hamburger_icon.svg.webp" alt="" class="md:hidden w-8" id="HamMenu">
         </div>
